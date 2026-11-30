@@ -20328,7 +20328,7 @@
   "2026-11-23": {
     "sessions": [
       {
-        "id": "bs1409",
+        "id": "bs1410",
         "type": "Push",
         "exercises": [
           {
@@ -20402,11 +20402,29 @@
               }
             ],
             "id": "bf1408"
+          },
+          {
+            "name": "EZ bar skull crusher",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 65.0
+              },
+              {
+                "reps": 10,
+                "weight": 65.0
+              },
+              {
+                "reps": 10,
+                "weight": 65.0
+              }
+            ],
+            "id": "bf1409"
           }
         ]
       },
       {
-        "id": "bs1416",
+        "id": "bs1417",
         "type": "Pull",
         "exercises": [
           {
@@ -20425,7 +20443,7 @@
                 "weight": 40.0
               }
             ],
-            "id": "bf1411"
+            "id": "bf1412"
           },
           {
             "name": "Standing EZ bar curls",
@@ -20443,7 +20461,7 @@
                 "weight": 70.0
               }
             ],
-            "id": "bf1412"
+            "id": "bf1413"
           },
           {
             "name": "BB Bent Over Row",
@@ -20461,7 +20479,7 @@
                 "weight": 135.0
               }
             ],
-            "id": "bf1413"
+            "id": "bf1414"
           },
           {
             "name": "Hammer Curls",
@@ -20479,7 +20497,7 @@
                 "weight": 45.0
               }
             ],
-            "id": "bf1414"
+            "id": "bf1415"
           },
           {
             "name": "Band Pull Aparts",
@@ -20497,7 +20515,107 @@
                 "weight": 0
               }
             ],
-            "id": "bf1415"
+            "id": "bf1416"
+          }
+        ]
+      }
+    ]
+  },
+  "2026-11-30": {
+    "sessions": [
+      {
+        "id": "bs1424",
+        "type": "Push",
+        "exercises": [
+          {
+            "name": "BB Bench Press",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 135.0
+              },
+              {
+                "reps": 10,
+                "weight": 135.0
+              },
+              {
+                "reps": 10,
+                "weight": 135.0
+              }
+            ],
+            "id": "bf1419"
+          },
+          {
+            "name": "DB Chest Fly",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 35.0
+              },
+              {
+                "reps": 10,
+                "weight": 35.0
+              },
+              {
+                "reps": 10,
+                "weight": 35.0
+              }
+            ],
+            "id": "bf1420"
+          },
+          {
+            "name": "DB Shoulder Press",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 40.0
+              },
+              {
+                "reps": 10,
+                "weight": 40.0
+              },
+              {
+                "reps": 10,
+                "weight": 40.0
+              }
+            ],
+            "id": "bf1421"
+          },
+          {
+            "name": "DB Lateral Raises",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 20.0
+              },
+              {
+                "reps": 12,
+                "weight": 20.0
+              },
+              {
+                "reps": 12,
+                "weight": 20.0
+              }
+            ],
+            "id": "bf1422"
+          },
+          {
+            "name": "EZ bar skull crusher",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 65.0
+              },
+              {
+                "reps": 10,
+                "weight": 65.0
+              },
+              {
+                "reps": 10,
+                "weight": 65.0
+              }
+            ],
+            "id": "bf1423"
           }
         ]
       }
