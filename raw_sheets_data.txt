@@ -795,8 +795,10 @@
 
 === TAB: 12-7 ===
 "Push dominant","Sets(reps)","weight"
-"BB Bench","3(10)","45 lbs"
-"DB flys","3(10)","35 lbs"
+"BB Bench","3(12,12,10)","45 lbs"
+"DB flys","3(12)","35 lbs"
 "db shoulder press","3(10)","40 lbs"
 "db lateral raises","3(12)","20 lbs"
 "EZ bar skull crusher","3(12,10,10)","25 lbs"
+
+"Started using the NordicTrack dumbbells this week"

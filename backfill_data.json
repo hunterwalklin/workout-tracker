@@ -20727,11 +20727,11 @@
             "name": "BB Bench Press",
             "sets": [
               {
-                "reps": 10,
+                "reps": 12,
                 "weight": 135.0
               },
               {
-                "reps": 10,
+                "reps": 12,
                 "weight": 135.0
               },
               {
@@ -20745,15 +20745,15 @@
             "name": "DB Chest Fly",
             "sets": [
               {
-                "reps": 10,
+                "reps": 12,
                 "weight": 35.0
               },
               {
-                "reps": 10,
+                "reps": 12,
                 "weight": 35.0
               },
               {
-                "reps": 10,
+                "reps": 12,
                 "weight": 35.0
               }
             ],
