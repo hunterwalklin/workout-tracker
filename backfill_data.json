@@ -20910,6 +20910,102 @@
             "id": "bf1444"
           }
         ]
+      },
+      {
+        "id": "bs1452",
+        "type": "Full Body",
+        "exercises": [
+          {
+            "name": "Reverse Lunges",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 25.0
+              },
+              {
+                "reps": 10,
+                "weight": 25.0
+              },
+              {
+                "reps": 10,
+                "weight": 25.0
+              }
+            ],
+            "id": "bf1447"
+          },
+          {
+            "name": "DB Goblet Squat",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 50.0
+              },
+              {
+                "reps": 12,
+                "weight": 50.0
+              },
+              {
+                "reps": 12,
+                "weight": 50.0
+              }
+            ],
+            "id": "bf1448"
+          },
+          {
+            "name": "Incline DB Bench Press",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 45.0
+              },
+              {
+                "reps": 10,
+                "weight": 45.0
+              },
+              {
+                "reps": 10,
+                "weight": 45.0
+              }
+            ],
+            "id": "bf1449"
+          },
+          {
+            "name": "Single arm DB row",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 40.0
+              },
+              {
+                "reps": 12,
+                "weight": 40.0
+              },
+              {
+                "reps": 12,
+                "weight": 40.0
+              }
+            ],
+            "id": "bf1450"
+          },
+          {
+            "name": "overhead db tricep extensions",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 35.0
+              },
+              {
+                "reps": 10,
+                "weight": 35.0
+              },
+              {
+                "reps": 10,
+                "weight": 35.0
+              }
+            ],
+            "id": "bf1451"
+          }
+        ]
       }
     ]
   }
