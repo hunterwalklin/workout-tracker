@@ -21202,6 +21202,66 @@
             "id": "bf1465"
           }
         ]
+      },
+      {
+        "id": "bs1471",
+        "type": "Arms",
+        "exercises": [
+          {
+            "name": "Incline DB Bench Press",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 45.0
+              },
+              {
+                "reps": 12,
+                "weight": 45.0
+              },
+              {
+                "reps": 12,
+                "weight": 45.0
+              }
+            ],
+            "id": "bf1468"
+          },
+          {
+            "name": "Single arm DB row",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 50.0
+              },
+              {
+                "reps": 10,
+                "weight": 50.0
+              },
+              {
+                "reps": 10,
+                "weight": 50.0
+              }
+            ],
+            "id": "bf1469"
+          },
+          {
+            "name": "Standing EZ bar curls",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 70.0
+              },
+              {
+                "reps": 12,
+                "weight": 70.0
+              },
+              {
+                "reps": 12,
+                "weight": 70.0
+              }
+            ],
+            "id": "bf1470"
+          }
+        ]
       }
     ]
   }

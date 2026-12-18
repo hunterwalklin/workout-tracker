@@ -804,9 +804,22 @@
 "Started using the NordicTrack dumbbells this week"
 
 === TAB: 12-14 ===
-"Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight"
-"BB Bench","3(12,10,8)","45 lbs","seated incline db curls","3(12,10,10)","40 lbs"
-"DB flys","3(12)","35 lbs","Standing EZ bar curls ","3(12)","27.5 lbs"
-"db shoulder press","3(12,11,10)","40 lbs","Bent over BB row","3(12)","45 lbs"
-"db lateral raises","3(12)","20 lbs","Hammer curls","3(12)","45 lbs"
-"EZ bar skull crusher","3(12)","25 lbs","band pull aparts","3(15)"
+"Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight","Arm Day","Sets(reps)","weight"
+"BB Bench","3(12,10,8)","45 lbs","seated incline db curls","3(12,10,10)","40 lbs","Assisted pullups","3(10,8,","Band"
+"DB flys","3(12)","35 lbs","Standing EZ bar curls ","3(12)","27.5 lbs","incline db press","3(12)","45 lbs"
+"db shoulder press","3(12,11,10)","40 lbs","Bent over BB row","3(12)","45 lbs","overhead db tricep extensions","3(12,","35 lbs"
+"db lateral raises","3(12)","20 lbs","Hammer curls","3(12)","45 lbs","Single arm DB row","3(10)","50 lbs"
+"EZ bar skull crusher","3(12)","25 lbs","band pull aparts","3(15)","","Standing EZ bar curls ","3(12)","27.5 lbs"
+
+"","","","","","","Core"
+"","","","","","","Try hanging leg raises/knee raises"
+"","","","","","","day 1 60/6 1 lap"
+"","","","","","","10 pushups"
+"","","","","","","10 jack knife situps"
+"","","","","","","20 russian twists"
+"","","","","","","20 a frames"
+"","","","","","","30 second hollow hold"
+"","","","","","","plank 60 seconds"
+
+
+"","","","","","","Holy shit haven't done core in awhile"
