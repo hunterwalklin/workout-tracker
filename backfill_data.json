@@ -8674,7 +8674,7 @@
   "2025-12-29": {
     "sessions": [
       {
-        "id": "bs0613",
+        "id": "bs0590",
         "type": "Push",
         "exercises": [
           {
@@ -8693,7 +8693,7 @@
                 "weight": 45.0
               }
             ],
-            "id": "bf0607"
+            "id": "bf0584"
           },
           {
             "name": "BB Bench Press",
@@ -8711,7 +8711,7 @@
                 "weight": 120.0
               }
             ],
-            "id": "bf0608"
+            "id": "bf0585"
           },
           {
             "name": "DB Chest Fly",
@@ -8729,7 +8729,7 @@
                 "weight": 25.0
               }
             ],
-            "id": "bf0609"
+            "id": "bf0586"
           },
           {
             "name": "BB Overhead Press",
@@ -8747,7 +8747,7 @@
                 "weight": 65.0
               }
             ],
-            "id": "bf0610"
+            "id": "bf0587"
           },
           {
             "name": "Lat Raise Machine",
@@ -8765,10 +8765,338 @@
                 "weight": 125.0
               }
             ],
-            "id": "bf0611"
+            "id": "bf0588"
           },
           {
             "name": "Cable Straight Bar Pushdowns",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 145.0
+              },
+              {
+                "reps": 10,
+                "weight": 145.0
+              },
+              {
+                "reps": 10,
+                "weight": 145.0
+              }
+            ],
+            "id": "bf0589"
+          }
+        ]
+      },
+      {
+        "id": "bs0598",
+        "type": "Pull",
+        "exercises": [
+          {
+            "name": "EZ Bar Preacher Curls",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 55.0
+              },
+              {
+                "reps": 10,
+                "weight": 55.0
+              },
+              {
+                "reps": 10,
+                "weight": 55.0
+              }
+            ],
+            "id": "bf0592"
+          },
+          {
+            "name": "Cable Curls",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 100.0
+              },
+              {
+                "reps": 10,
+                "weight": 100.0
+              },
+              {
+                "reps": 10,
+                "weight": 100.0
+              }
+            ],
+            "id": "bf0593"
+          },
+          {
+            "name": "Hammer Curls",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 40.0
+              },
+              {
+                "reps": 10,
+                "weight": 40.0
+              },
+              {
+                "reps": 10,
+                "weight": 40.0
+              }
+            ],
+            "id": "bf0594"
+          },
+          {
+            "name": "DB Upright Row",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 50.0
+              },
+              {
+                "reps": 10,
+                "weight": 50.0
+              },
+              {
+                "reps": 10,
+                "weight": 50.0
+              }
+            ],
+            "id": "bf0595"
+          },
+          {
+            "name": "Band Pull Aparts",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 0
+              },
+              {
+                "reps": 10,
+                "weight": 0
+              },
+              {
+                "reps": 10,
+                "weight": 0
+              }
+            ],
+            "id": "bf0596"
+          },
+          {
+            "name": "Lat Pulldowns",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 145.0
+              },
+              {
+                "reps": 10,
+                "weight": 145.0
+              },
+              {
+                "reps": 10,
+                "weight": 145.0
+              }
+            ],
+            "id": "bf0597"
+          }
+        ]
+      }
+    ]
+  },
+  "2026-01-05": {
+    "sessions": [
+      {
+        "id": "bs0605",
+        "type": "Push",
+        "exercises": [
+          {
+            "name": "DB Bench Press",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 50.0
+              },
+              {
+                "reps": 10,
+                "weight": 50.0
+              },
+              {
+                "reps": 10,
+                "weight": 50.0
+              }
+            ],
+            "id": "bf0600"
+          },
+          {
+            "name": "DB Chest Fly",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 25.0
+              },
+              {
+                "reps": 10,
+                "weight": 25.0
+              },
+              {
+                "reps": 10,
+                "weight": 25.0
+              }
+            ],
+            "id": "bf0601"
+          },
+          {
+            "name": "Chest Press Machine",
+            "sets": [
+              {
+                "reps": 8,
+                "weight": 115.0
+              },
+              {
+                "reps": 8,
+                "weight": 115.0
+              },
+              {
+                "reps": 8,
+                "weight": 115.0
+              }
+            ],
+            "id": "bf0602"
+          },
+          {
+            "name": "DB Shoulder Press",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 35.0
+              },
+              {
+                "reps": 10,
+                "weight": 35.0
+              },
+              {
+                "reps": 10,
+                "weight": 35.0
+              }
+            ],
+            "id": "bf0603"
+          },
+          {
+            "name": "Cable Straight Bar Pushdowns",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 145.0
+              },
+              {
+                "reps": 10,
+                "weight": 145.0
+              },
+              {
+                "reps": 10,
+                "weight": 145.0
+              }
+            ],
+            "id": "bf0604"
+          }
+        ]
+      },
+      {
+        "id": "bs0613",
+        "type": "Pull",
+        "exercises": [
+          {
+            "name": "Seated Incline DB Curls",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 35.0
+              },
+              {
+                "reps": 10,
+                "weight": 35.0
+              },
+              {
+                "reps": 6,
+                "weight": 35.0
+              }
+            ],
+            "id": "bf0607"
+          },
+          {
+            "name": "Cable Curls",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 100.0
+              },
+              {
+                "reps": 10,
+                "weight": 100.0
+              },
+              {
+                "reps": 10,
+                "weight": 100.0
+              }
+            ],
+            "id": "bf0608"
+          },
+          {
+            "name": "DB Upright Row",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 50.0
+              },
+              {
+                "reps": 10,
+                "weight": 50.0
+              },
+              {
+                "reps": 10,
+                "weight": 50.0
+              }
+            ],
+            "id": "bf0609"
+          },
+          {
+            "name": "Band Pull Aparts",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 0
+              },
+              {
+                "reps": 10,
+                "weight": 0
+              },
+              {
+                "reps": 10,
+                "weight": 0
+              }
+            ],
+            "id": "bf0610"
+          },
+          {
+            "name": "Lat Pulldowns",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 145.0
+              },
+              {
+                "reps": 10,
+                "weight": 145.0
+              },
+              {
+                "reps": 10,
+                "weight": 145.0
+              }
+            ],
+            "id": "bf0611"
+          },
+          {
+            "name": "Seated Cable Row (Wide Grip)",
             "sets": [
               {
                 "reps": 10,
@@ -8789,334 +9117,6 @@
       },
       {
         "id": "bs0621",
-        "type": "Pull",
-        "exercises": [
-          {
-            "name": "EZ Bar Preacher Curls",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 55.0
-              },
-              {
-                "reps": 10,
-                "weight": 55.0
-              },
-              {
-                "reps": 10,
-                "weight": 55.0
-              }
-            ],
-            "id": "bf0615"
-          },
-          {
-            "name": "Cable Curls",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 100.0
-              },
-              {
-                "reps": 10,
-                "weight": 100.0
-              },
-              {
-                "reps": 10,
-                "weight": 100.0
-              }
-            ],
-            "id": "bf0616"
-          },
-          {
-            "name": "Hammer Curls",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 40.0
-              },
-              {
-                "reps": 10,
-                "weight": 40.0
-              },
-              {
-                "reps": 10,
-                "weight": 40.0
-              }
-            ],
-            "id": "bf0617"
-          },
-          {
-            "name": "DB Upright Row",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 50.0
-              },
-              {
-                "reps": 10,
-                "weight": 50.0
-              },
-              {
-                "reps": 10,
-                "weight": 50.0
-              }
-            ],
-            "id": "bf0618"
-          },
-          {
-            "name": "Band Pull Aparts",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 0
-              },
-              {
-                "reps": 10,
-                "weight": 0
-              },
-              {
-                "reps": 10,
-                "weight": 0
-              }
-            ],
-            "id": "bf0619"
-          },
-          {
-            "name": "Lat Pulldowns",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 145.0
-              },
-              {
-                "reps": 10,
-                "weight": 145.0
-              },
-              {
-                "reps": 10,
-                "weight": 145.0
-              }
-            ],
-            "id": "bf0620"
-          }
-        ]
-      }
-    ]
-  },
-  "2026-01-05": {
-    "sessions": [
-      {
-        "id": "bs0589",
-        "type": "Push",
-        "exercises": [
-          {
-            "name": "DB Bench Press",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 50.0
-              },
-              {
-                "reps": 10,
-                "weight": 50.0
-              },
-              {
-                "reps": 10,
-                "weight": 50.0
-              }
-            ],
-            "id": "bf0584"
-          },
-          {
-            "name": "DB Chest Fly",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 25.0
-              },
-              {
-                "reps": 10,
-                "weight": 25.0
-              },
-              {
-                "reps": 10,
-                "weight": 25.0
-              }
-            ],
-            "id": "bf0585"
-          },
-          {
-            "name": "Chest Press Machine",
-            "sets": [
-              {
-                "reps": 8,
-                "weight": 115.0
-              },
-              {
-                "reps": 8,
-                "weight": 115.0
-              },
-              {
-                "reps": 8,
-                "weight": 115.0
-              }
-            ],
-            "id": "bf0586"
-          },
-          {
-            "name": "DB Shoulder Press",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 35.0
-              },
-              {
-                "reps": 10,
-                "weight": 35.0
-              },
-              {
-                "reps": 10,
-                "weight": 35.0
-              }
-            ],
-            "id": "bf0587"
-          },
-          {
-            "name": "Cable Straight Bar Pushdowns",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 145.0
-              },
-              {
-                "reps": 10,
-                "weight": 145.0
-              },
-              {
-                "reps": 10,
-                "weight": 145.0
-              }
-            ],
-            "id": "bf0588"
-          }
-        ]
-      },
-      {
-        "id": "bs0597",
-        "type": "Pull",
-        "exercises": [
-          {
-            "name": "Seated Incline DB Curls",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 35.0
-              },
-              {
-                "reps": 10,
-                "weight": 35.0
-              },
-              {
-                "reps": 6,
-                "weight": 35.0
-              }
-            ],
-            "id": "bf0591"
-          },
-          {
-            "name": "Cable Curls",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 100.0
-              },
-              {
-                "reps": 10,
-                "weight": 100.0
-              },
-              {
-                "reps": 10,
-                "weight": 100.0
-              }
-            ],
-            "id": "bf0592"
-          },
-          {
-            "name": "DB Upright Row",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 50.0
-              },
-              {
-                "reps": 10,
-                "weight": 50.0
-              },
-              {
-                "reps": 10,
-                "weight": 50.0
-              }
-            ],
-            "id": "bf0593"
-          },
-          {
-            "name": "Band Pull Aparts",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 0
-              },
-              {
-                "reps": 10,
-                "weight": 0
-              },
-              {
-                "reps": 10,
-                "weight": 0
-              }
-            ],
-            "id": "bf0594"
-          },
-          {
-            "name": "Lat Pulldowns",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 145.0
-              },
-              {
-                "reps": 10,
-                "weight": 145.0
-              },
-              {
-                "reps": 10,
-                "weight": 145.0
-              }
-            ],
-            "id": "bf0595"
-          },
-          {
-            "name": "Seated Cable Row (Wide Grip)",
-            "sets": [
-              {
-                "reps": 10,
-                "weight": 145.0
-              },
-              {
-                "reps": 10,
-                "weight": 145.0
-              },
-              {
-                "reps": 10,
-                "weight": 145.0
-              }
-            ],
-            "id": "bf0596"
-          }
-        ]
-      },
-      {
-        "id": "bs0605",
         "type": "Legs",
         "exercises": [
           {
@@ -9135,7 +9135,7 @@
                 "weight": 185.0
               }
             ],
-            "id": "bf0599"
+            "id": "bf0615"
           },
           {
             "name": "Smith Squat",
@@ -9153,7 +9153,7 @@
                 "weight": 80.0
               }
             ],
-            "id": "bf0600"
+            "id": "bf0616"
           },
           {
             "name": "Leg Extensions",
@@ -9171,7 +9171,7 @@
                 "weight": 175.0
               }
             ],
-            "id": "bf0601"
+            "id": "bf0617"
           },
           {
             "name": "Hip Abduction",
@@ -9189,7 +9189,7 @@
                 "weight": 160.0
               }
             ],
-            "id": "bf0602"
+            "id": "bf0618"
           },
           {
             "name": "Hip Adduction",
@@ -9207,7 +9207,7 @@
                 "weight": 160.0
               }
             ],
-            "id": "bf0603"
+            "id": "bf0619"
           },
           {
             "name": "Seated Calf Raises",
@@ -9225,7 +9225,7 @@
                 "weight": 140.0
               }
             ],
-            "id": "bf0604"
+            "id": "bf0620"
           }
         ]
       }
@@ -21260,6 +21260,128 @@
               }
             ],
             "id": "bf1470"
+          }
+        ]
+      },
+      {
+        "id": "bs1479",
+        "type": "Legs",
+        "exercises": [
+          {
+            "name": "BB Back Squat",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 155.0
+              },
+              {
+                "reps": 10,
+                "weight": 155.0
+              },
+              {
+                "reps": 10,
+                "weight": 155.0
+              }
+            ],
+            "id": "bf1473"
+          },
+          {
+            "name": "BB RDL",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 185.0
+              },
+              {
+                "reps": 10,
+                "weight": 185.0
+              },
+              {
+                "reps": 10,
+                "weight": 185.0
+              }
+            ],
+            "id": "bf1474"
+          },
+          {
+            "name": "Kettlebell Swings",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 20.0
+              },
+              {
+                "reps": 12,
+                "weight": 20.0
+              },
+              {
+                "reps": 12,
+                "weight": 20.0
+              }
+            ],
+            "id": "bf1475"
+          },
+          {
+            "name": "Reverse Lunges",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 25.0
+              },
+              {
+                "reps": 10,
+                "weight": 25.0
+              },
+              {
+                "reps": 10,
+                "weight": 25.0
+              }
+            ],
+            "id": "bf1476"
+          },
+          {
+            "name": "DB Goblet Squat",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 50.0
+              },
+              {
+                "reps": 12,
+                "weight": 50.0
+              },
+              {
+                "reps": 12,
+                "weight": 50.0
+              }
+            ],
+            "id": "bf1477"
+          },
+          {
+            "name": "Calf Raises",
+            "sets": [
+              {
+                "reps": 25,
+                "weight": 0
+              },
+              {
+                "reps": 25,
+                "weight": 0
+              },
+              {
+                "reps": 25,
+                "weight": 0
+              },
+              {
+                "reps": 25,
+                "weight": 0
+              },
+              {
+                "reps": 25,
+                "weight": 0
+              }
+            ],
+            "id": "bf1478"
           }
         ]
       }

@@ -378,6 +378,15 @@
 
 === TAB: 2026!!! ===
 
+=== TAB: 12-29 ===
+"Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight","Leg dominant","Sets(reps)","weight"
+"incline db press","3(10)","45 lbs","ez bar preacher curls","3(10)","20 lbs"
+"BB bench press","3(8)","37.5 lbs","cable curls","3(10)","100 lbs"
+"DB flys","3(10)","25 lbs","hammer curls","3(10)","40 lbs"
+"bb overhead press","3(10)","10 lbs","db standing rows","3(10)","50 lbs"
+"Lat raise machine","3(10)","125 lbs","band pull aparts","3(10)","red band"
+"Straight bar push down","3(10)","145 lbs","lat pulldowns","3(10)","145 lbs"
+
 === TAB: 1-5 ===
 "Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight","Leg dominant","Sets(reps)","weight"
 "DB bench press","3(10)","50 lbs","seated incline db curls","3(10,10,6)","35 lbs  hard","RDL","3(10)","70 lbs"
@@ -387,15 +396,6 @@
 "Straight bar push down","3(10)","145 lbs","lat pulldowns","3(10)","145 lbs","Hip adduction (in)","3(10)","160 lbs"
 "","","","seated cable row wide grip","3(10)","145 lbs","Sitting calf raises","3(15)","140 lbs"
 "Shoulders difficult after hard chest"
-
-=== TAB: 12-29 ===
-"Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight","Leg dominant","Sets(reps)","weight"
-"incline db press","3(10)","45 lbs","ez bar preacher curls","3(10)","20 lbs"
-"BB bench press","3(8)","37.5 lbs","cable curls","3(10)","100 lbs"
-"DB flys","3(10)","25 lbs","hammer curls","3(10)","40 lbs"
-"bb overhead press","3(10)","10 lbs","db standing rows","3(10)","50 lbs"
-"Lat raise machine","3(10)","125 lbs","band pull aparts","3(10)","red band"
-"Straight bar push down","3(10)","145 lbs","lat pulldowns","3(10)","145 lbs"
 
 === TAB: 1-12 ===
 "Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight","Leg dominant","Sets(reps)","weight"
@@ -804,13 +804,13 @@
 "Started using the NordicTrack dumbbells this week"
 
 === TAB: 12-14 ===
-"Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight","Arm Day","Sets(reps)","weight"
-"BB Bench","3(12,10,8)","45 lbs","seated incline db curls","3(12,10,10)","40 lbs","Assisted pullups","3(10,8,","Band"
-"DB flys","3(12)","35 lbs","Standing EZ bar curls ","3(12)","27.5 lbs","incline db press","3(12)","45 lbs"
-"db shoulder press","3(12,11,10)","40 lbs","Bent over BB row","3(12)","45 lbs","overhead db tricep extensions","3(12,","35 lbs"
-"db lateral raises","3(12)","20 lbs","Hammer curls","3(12)","45 lbs","Single arm DB row","3(10)","50 lbs"
-"EZ bar skull crusher","3(12)","25 lbs","band pull aparts","3(15)","","Standing EZ bar curls ","3(12)","27.5 lbs"
-
+"Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight","Arm Day","Sets(reps)","weight","Leg Day","Sets(reps)","weight"
+"BB Bench","3(12,10,8)","45 lbs","seated incline db curls","3(12,10,10)","40 lbs","Assisted pullups","3(10,8,","Band","BB Squat","3(10)","55 lbs"
+"DB flys","3(12)","35 lbs","Standing EZ bar curls ","3(12)","27.5 lbs","incline db press","3(12)","45 lbs","BB RDL","3(10)","70 lbs"
+"db shoulder press","3(12,11,10)","40 lbs","Bent over BB row","3(12)","45 lbs","overhead db tricep extensions","3(12,","35 lbs","kettleball swings","3(12)","20 lbs light"
+"db lateral raises","3(12)","20 lbs","Hammer curls","3(12)","45 lbs","Single arm DB row","3(10)","50 lbs","reverse lunges","3(10 each leg)","25 lbs"
+"EZ bar skull crusher","3(12)","25 lbs","band pull aparts","3(15)","","Standing EZ bar curls ","3(12)","27.5 lbs","db goblet squat","3(12)","50 lbs"
+"","","","","","","","","","Calf raises ","5(25)","0 lbs"
 "","","","","","","Core"
 "","","","","","","Try hanging leg raises/knee raises"
 "","","","","","","day 1 60/6 1 lap"
