@@ -21204,7 +21204,7 @@
         ]
       },
       {
-        "id": "bs1471",
+        "id": "bs1472",
         "type": "Arms",
         "exercises": [
           {
@@ -21226,6 +21226,24 @@
             "id": "bf1468"
           },
           {
+            "name": "overhead db tricep extensions",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 35.0
+              },
+              {
+                "reps": 12,
+                "weight": 35.0
+              },
+              {
+                "reps": 12,
+                "weight": 35.0
+              }
+            ],
+            "id": "bf1469"
+          },
+          {
             "name": "Single arm DB row",
             "sets": [
               {
@@ -21241,7 +21259,7 @@
                 "weight": 50.0
               }
             ],
-            "id": "bf1469"
+            "id": "bf1470"
           },
           {
             "name": "Standing EZ bar curls",
@@ -21259,12 +21277,12 @@
                 "weight": 70.0
               }
             ],
-            "id": "bf1470"
+            "id": "bf1471"
           }
         ]
       },
       {
-        "id": "bs1479",
+        "id": "bs1480",
         "type": "Legs",
         "exercises": [
           {
@@ -21283,7 +21301,7 @@
                 "weight": 155.0
               }
             ],
-            "id": "bf1473"
+            "id": "bf1474"
           },
           {
             "name": "BB RDL",
@@ -21301,7 +21319,7 @@
                 "weight": 185.0
               }
             ],
-            "id": "bf1474"
+            "id": "bf1475"
           },
           {
             "name": "Kettlebell Swings",
@@ -21319,7 +21337,7 @@
                 "weight": 20.0
               }
             ],
-            "id": "bf1475"
+            "id": "bf1476"
           },
           {
             "name": "Reverse Lunges",
@@ -21337,7 +21355,7 @@
                 "weight": 25.0
               }
             ],
-            "id": "bf1476"
+            "id": "bf1477"
           },
           {
             "name": "DB Goblet Squat",
@@ -21355,7 +21373,7 @@
                 "weight": 50.0
               }
             ],
-            "id": "bf1477"
+            "id": "bf1478"
           },
           {
             "name": "Calf Raises",
@@ -21381,7 +21399,89 @@
                 "weight": 0
               }
             ],
-            "id": "bf1478"
+            "id": "bf1479"
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-21": {
+    "sessions": [
+      {
+        "id": "bs1486",
+        "type": "Push",
+        "exercises": [
+          {
+            "name": "DB Chest Fly",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 35.0
+              },
+              {
+                "reps": 12,
+                "weight": 35.0
+              },
+              {
+                "reps": 12,
+                "weight": 35.0
+              }
+            ],
+            "id": "bf1482"
+          },
+          {
+            "name": "DB Shoulder Press",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 40.0
+              },
+              {
+                "reps": 11,
+                "weight": 40.0
+              },
+              {
+                "reps": 10,
+                "weight": 40.0
+              }
+            ],
+            "id": "bf1483"
+          },
+          {
+            "name": "DB Lateral Raises",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 22.5
+              },
+              {
+                "reps": 12,
+                "weight": 22.5
+              },
+              {
+                "reps": 12,
+                "weight": 22.5
+              }
+            ],
+            "id": "bf1484"
+          },
+          {
+            "name": "overhead db tricep extensions",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 35.0
+              },
+              {
+                "reps": 12,
+                "weight": 35.0
+              },
+              {
+                "reps": 12,
+                "weight": 35.0
+              }
+            ],
+            "id": "bf1485"
           }
         ]
       }
