@@ -21408,9 +21408,27 @@
   "2026-12-21": {
     "sessions": [
       {
-        "id": "bs1486",
+        "id": "bs1487",
         "type": "Push",
         "exercises": [
+          {
+            "name": "BB Bench Press",
+            "sets": [
+              {
+                "reps": 8,
+                "weight": 145.0
+              },
+              {
+                "reps": 8,
+                "weight": 145.0
+              },
+              {
+                "reps": 6,
+                "weight": 145.0
+              }
+            ],
+            "id": "bf1482"
+          },
           {
             "name": "DB Chest Fly",
             "sets": [
@@ -21427,7 +21445,7 @@
                 "weight": 35.0
               }
             ],
-            "id": "bf1482"
+            "id": "bf1483"
           },
           {
             "name": "DB Shoulder Press",
@@ -21437,15 +21455,15 @@
                 "weight": 40.0
               },
               {
-                "reps": 11,
+                "reps": 12,
                 "weight": 40.0
               },
               {
-                "reps": 10,
+                "reps": 12,
                 "weight": 40.0
               }
             ],
-            "id": "bf1483"
+            "id": "bf1484"
           },
           {
             "name": "DB Lateral Raises",
@@ -21463,7 +21481,7 @@
                 "weight": 22.5
               }
             ],
-            "id": "bf1484"
+            "id": "bf1485"
           },
           {
             "name": "overhead db tricep extensions",
@@ -21481,7 +21499,7 @@
                 "weight": 35.0
               }
             ],
-            "id": "bf1485"
+            "id": "bf1486"
           }
         ]
       }

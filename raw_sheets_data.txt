@@ -826,8 +826,8 @@
 
 === TAB: 12-21 ===
 "Push dominant","Sets(reps)","weight"
-"BB Bench","3(8,8,","50 lbs"
+"BB Bench","3(8,8,6)","50 lbs"
 "DB flys","3(12)","35 lbs"
-"db shoulder press","3(12,11,10)","40 lbs"
+"db shoulder press","3(12)","40 lbs"
 "db lateral raises","3(12)","22.5 lbs"
 "overhead db tricep extensions","3(12)","35 lbs"
