@@ -21204,9 +21204,27 @@
         ]
       },
       {
-        "id": "bs1472",
+        "id": "bs1473",
         "type": "Arms",
         "exercises": [
+          {
+            "name": "Assisted pullups",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 0
+              },
+              {
+                "reps": 8,
+                "weight": 0
+              },
+              {
+                "reps": 8,
+                "weight": 0
+              }
+            ],
+            "id": "bf1468"
+          },
           {
             "name": "Incline DB Bench Press",
             "sets": [
@@ -21223,7 +21241,7 @@
                 "weight": 45.0
               }
             ],
-            "id": "bf1468"
+            "id": "bf1469"
           },
           {
             "name": "overhead db tricep extensions",
@@ -21241,7 +21259,7 @@
                 "weight": 35.0
               }
             ],
-            "id": "bf1469"
+            "id": "bf1470"
           },
           {
             "name": "Single arm DB row",
@@ -21259,7 +21277,7 @@
                 "weight": 50.0
               }
             ],
-            "id": "bf1470"
+            "id": "bf1471"
           },
           {
             "name": "Standing EZ bar curls",
@@ -21277,12 +21295,12 @@
                 "weight": 70.0
               }
             ],
-            "id": "bf1471"
+            "id": "bf1472"
           }
         ]
       },
       {
-        "id": "bs1480",
+        "id": "bs1481",
         "type": "Legs",
         "exercises": [
           {
@@ -21301,7 +21319,7 @@
                 "weight": 155.0
               }
             ],
-            "id": "bf1474"
+            "id": "bf1475"
           },
           {
             "name": "BB RDL",
@@ -21319,7 +21337,7 @@
                 "weight": 185.0
               }
             ],
-            "id": "bf1475"
+            "id": "bf1476"
           },
           {
             "name": "Kettlebell Swings",
@@ -21337,7 +21355,7 @@
                 "weight": 20.0
               }
             ],
-            "id": "bf1476"
+            "id": "bf1477"
           },
           {
             "name": "Reverse Lunges",
@@ -21355,7 +21373,7 @@
                 "weight": 25.0
               }
             ],
-            "id": "bf1477"
+            "id": "bf1478"
           },
           {
             "name": "DB Goblet Squat",
@@ -21373,7 +21391,7 @@
                 "weight": 50.0
               }
             ],
-            "id": "bf1478"
+            "id": "bf1479"
           },
           {
             "name": "Calf Raises",
@@ -21399,7 +21417,7 @@
                 "weight": 0
               }
             ],
-            "id": "bf1479"
+            "id": "bf1480"
           }
         ]
       }
@@ -21408,7 +21426,7 @@
   "2026-12-21": {
     "sessions": [
       {
-        "id": "bs1487",
+        "id": "bs1488",
         "type": "Push",
         "exercises": [
           {
@@ -21427,7 +21445,7 @@
                 "weight": 145.0
               }
             ],
-            "id": "bf1482"
+            "id": "bf1483"
           },
           {
             "name": "DB Chest Fly",
@@ -21445,7 +21463,7 @@
                 "weight": 35.0
               }
             ],
-            "id": "bf1483"
+            "id": "bf1484"
           },
           {
             "name": "DB Shoulder Press",
@@ -21463,7 +21481,7 @@
                 "weight": 40.0
               }
             ],
-            "id": "bf1484"
+            "id": "bf1485"
           },
           {
             "name": "DB Lateral Raises",
@@ -21481,7 +21499,7 @@
                 "weight": 22.5
               }
             ],
-            "id": "bf1485"
+            "id": "bf1486"
           },
           {
             "name": "overhead db tricep extensions",
@@ -21499,7 +21517,121 @@
                 "weight": 35.0
               }
             ],
-            "id": "bf1486"
+            "id": "bf1487"
+          }
+        ]
+      },
+      {
+        "id": "bs1496",
+        "type": "Pull",
+        "exercises": [
+          {
+            "name": "Assisted pullups",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 0
+              },
+              {
+                "reps": 10,
+                "weight": 0
+              },
+              {
+                "reps": 10,
+                "weight": 0
+              }
+            ],
+            "id": "bf1490"
+          },
+          {
+            "name": "Seated Incline DB Curls",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 35.0
+              },
+              {
+                "reps": 10,
+                "weight": 35.0
+              },
+              {
+                "reps": 10,
+                "weight": 35.0
+              }
+            ],
+            "id": "bf1491"
+          },
+          {
+            "name": "Standing EZ bar curls",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 70.0
+              },
+              {
+                "reps": 12,
+                "weight": 70.0
+              },
+              {
+                "reps": 12,
+                "weight": 70.0
+              }
+            ],
+            "id": "bf1492"
+          },
+          {
+            "name": "BB Bent Over Row",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 135.0
+              },
+              {
+                "reps": 12,
+                "weight": 135.0
+              },
+              {
+                "reps": 12,
+                "weight": 135.0
+              }
+            ],
+            "id": "bf1493"
+          },
+          {
+            "name": "Hammer Curls",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 45.0
+              },
+              {
+                "reps": 12,
+                "weight": 45.0
+              },
+              {
+                "reps": 12,
+                "weight": 45.0
+              }
+            ],
+            "id": "bf1494"
+          },
+          {
+            "name": "Band Pull Aparts",
+            "sets": [
+              {
+                "reps": 15,
+                "weight": 0
+              },
+              {
+                "reps": 15,
+                "weight": 0
+              },
+              {
+                "reps": 15,
+                "weight": 0
+              }
+            ],
+            "id": "bf1495"
           }
         ]
       }

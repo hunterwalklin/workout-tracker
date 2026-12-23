@@ -805,7 +805,7 @@
 
 === TAB: 12-14 ===
 "Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight","Arm Day","Sets(reps)","weight","Leg Day","Sets(reps)","weight"
-"BB Bench","3(12,10,8)","45 lbs","seated incline db curls","3(12,10,10)","40 lbs","Assisted pullups","3(10,8,","Band","BB Squat","3(10)","55 lbs"
+"BB Bench","3(12,10,8)","45 lbs","seated incline db curls","3(12,10,10)","40 lbs","Assisted pullups","3(10,8,8)","Band","BB Squat","3(10)","55 lbs"
 "DB flys","3(12)","35 lbs","Standing EZ bar curls ","3(12)","27.5 lbs","incline db press","3(12)","45 lbs","BB RDL","3(10)","70 lbs"
 "db shoulder press","3(12,11,10)","40 lbs","Bent over BB row","3(12)","45 lbs","overhead db tricep extensions","3(12)","35 lbs","kettleball swings","3(12)","20 lbs light"
 "db lateral raises","3(12)","20 lbs","Hammer curls","3(12)","45 lbs","Single arm DB row","3(10)","50 lbs","reverse lunges","3(10 each leg)","25 lbs"
@@ -825,9 +825,10 @@
 "","","","","","","Holy shit haven't done core in awhile"
 
 === TAB: 12-21 ===
-"Push dominant","Sets(reps)","weight"
-"BB Bench","3(8,8,6)","50 lbs"
-"DB flys","3(12)","35 lbs"
-"db shoulder press","3(12)","40 lbs"
-"db lateral raises","3(12)","22.5 lbs"
-"overhead db tricep extensions","3(12)","35 lbs"
+"Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight"
+"BB Bench","3(8,8,6)","50 lbs","Assisted pullups","3(10)","Band"
+"DB flys","3(12)","35 lbs","seated incline db curls","3(10)","35 lbs"
+"db shoulder press","3(12)","40 lbs","Standing EZ bar curls ","3(12)","27.5 lbs"
+"db lateral raises","3(12)","22.5 lbs","Bent over BB row","3(12)","45 lbs"
+"overhead db tricep extensions","3(12)","35 lbs","Hammer curls","3(12)","45 lbs"
+"","","","band pull aparts","3(15)"
