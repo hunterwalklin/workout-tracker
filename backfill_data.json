@@ -21634,6 +21634,110 @@
             "id": "bf1495"
           }
         ]
+      },
+      {
+        "id": "bs1503",
+        "type": "Legs",
+        "exercises": [
+          {
+            "name": "BB Back Squat",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 155.0
+              },
+              {
+                "reps": 12,
+                "weight": 155.0
+              },
+              {
+                "reps": 12,
+                "weight": 155.0
+              }
+            ],
+            "id": "bf1498"
+          },
+          {
+            "name": "BB RDL",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 185.0
+              },
+              {
+                "reps": 12,
+                "weight": 185.0
+              },
+              {
+                "reps": 12,
+                "weight": 185.0
+              }
+            ],
+            "id": "bf1499"
+          },
+          {
+            "name": "Reverse Lunges",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 30.0
+              },
+              {
+                "reps": 10,
+                "weight": 30.0
+              },
+              {
+                "reps": 10,
+                "weight": 30.0
+              }
+            ],
+            "id": "bf1500"
+          },
+          {
+            "name": "DB Goblet Squat",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 50.0
+              },
+              {
+                "reps": 12,
+                "weight": 50.0
+              },
+              {
+                "reps": 12,
+                "weight": 50.0
+              }
+            ],
+            "id": "bf1501"
+          },
+          {
+            "name": "Calf Raises",
+            "sets": [
+              {
+                "reps": 25,
+                "weight": 0
+              },
+              {
+                "reps": 25,
+                "weight": 0
+              },
+              {
+                "reps": 25,
+                "weight": 0
+              },
+              {
+                "reps": 25,
+                "weight": 0
+              },
+              {
+                "reps": 25,
+                "weight": 0
+              }
+            ],
+            "id": "bf1502"
+          }
+        ]
       }
     ]
   }

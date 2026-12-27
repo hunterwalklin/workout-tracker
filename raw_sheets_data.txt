@@ -825,10 +825,10 @@
 "","","","","","","Holy shit haven't done core in awhile"
 
 === TAB: 12-21 ===
-"Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight"
-"BB Bench","3(8,8,6)","50 lbs","Assisted pullups","3(10)","Band"
-"DB flys","3(12)","35 lbs","seated incline db curls","3(10)","35 lbs"
-"db shoulder press","3(12)","40 lbs","Standing EZ bar curls ","3(12)","27.5 lbs"
-"db lateral raises","3(12)","22.5 lbs","Bent over BB row","3(12)","45 lbs"
-"overhead db tricep extensions","3(12)","35 lbs","Hammer curls","3(12)","45 lbs"
+"Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight","Leg Day","Sets(reps)","weight"
+"BB Bench","3(8,8,6)","50 lbs","Assisted pullups","3(10)","Band","BB Squat","3(12)","55 lbs"
+"DB flys","3(12)","35 lbs","seated incline db curls","3(10)","35 lbs","BB RDL","3(12)","70 lbs"
+"db shoulder press","3(12)","40 lbs","Standing EZ bar curls ","3(12)","27.5 lbs","reverse lunges","3(10 each leg)","30 lbs"
+"db lateral raises","3(12)","22.5 lbs","Bent over BB row","3(12)","45 lbs","db goblet squat","3(12)","50 lbs"
+"overhead db tricep extensions","3(12)","35 lbs","Hammer curls","3(12)","45 lbs","Calf raises ","5(25)","0 lbs"
 "","","","band pull aparts","3(15)"
