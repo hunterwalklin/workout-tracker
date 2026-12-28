@@ -832,3 +832,11 @@
 "db lateral raises","3(12)","22.5 lbs","Bent over BB row","3(12)","45 lbs","db goblet squat","3(12)","50 lbs"
 "overhead db tricep extensions","3(12)","35 lbs","Hammer curls","3(12)","45 lbs","Calf raises ","5(25)","0 lbs"
 "","","","band pull aparts","3(15)"
+
+=== TAB: 12-28 ===
+"Push dominant","Sets(reps)","weight"
+"incline db press","3(10,10,12)","50 lbs"
+"DB flys","3(12)","35 lbs"
+"db shoulder press","3(12,12,8)","40 lbs"
+"db lateral raises","3(12)","22.5 lbs"
+"overhead db tricep extensions","3(12)","35 lbs"

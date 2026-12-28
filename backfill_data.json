@@ -21740,5 +21740,105 @@
         ]
       }
     ]
+  },
+  "2026-12-28": {
+    "sessions": [
+      {
+        "id": "bs1510",
+        "type": "Push",
+        "exercises": [
+          {
+            "name": "Incline DB Bench Press",
+            "sets": [
+              {
+                "reps": 10,
+                "weight": 50.0
+              },
+              {
+                "reps": 10,
+                "weight": 50.0
+              },
+              {
+                "reps": 12,
+                "weight": 50.0
+              }
+            ],
+            "id": "bf1505"
+          },
+          {
+            "name": "DB Chest Fly",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 35.0
+              },
+              {
+                "reps": 12,
+                "weight": 35.0
+              },
+              {
+                "reps": 12,
+                "weight": 35.0
+              }
+            ],
+            "id": "bf1506"
+          },
+          {
+            "name": "DB Shoulder Press",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 40.0
+              },
+              {
+                "reps": 12,
+                "weight": 40.0
+              },
+              {
+                "reps": 8,
+                "weight": 40.0
+              }
+            ],
+            "id": "bf1507"
+          },
+          {
+            "name": "DB Lateral Raises",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 22.5
+              },
+              {
+                "reps": 12,
+                "weight": 22.5
+              },
+              {
+                "reps": 12,
+                "weight": 22.5
+              }
+            ],
+            "id": "bf1508"
+          },
+          {
+            "name": "overhead db tricep extensions",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 35.0
+              },
+              {
+                "reps": 12,
+                "weight": 35.0
+              },
+              {
+                "reps": 12,
+                "weight": 35.0
+              }
+            ],
+            "id": "bf1509"
+          }
+        ]
+      }
+    ]
   }
 }
