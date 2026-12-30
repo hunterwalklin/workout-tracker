@@ -21838,6 +21838,198 @@
             "id": "bf1509"
           }
         ]
+      },
+      {
+        "id": "bs1518",
+        "type": "Pull",
+        "exercises": [
+          {
+            "name": "Assisted pullups",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 0
+              },
+              {
+                "reps": 12,
+                "weight": 0
+              },
+              {
+                "reps": 8,
+                "weight": 0
+              }
+            ],
+            "id": "bf1512"
+          },
+          {
+            "name": "Seated Incline DB Curls",
+            "sets": [
+              {
+                "reps": 8,
+                "weight": 40.0
+              },
+              {
+                "reps": 10,
+                "weight": 40.0
+              },
+              {
+                "reps": 9,
+                "weight": 40.0
+              }
+            ],
+            "id": "bf1513"
+          },
+          {
+            "name": "Single Arm DB Curl",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 25.0
+              },
+              {
+                "reps": 10,
+                "weight": 25.0
+              },
+              {
+                "reps": 12,
+                "weight": 25.0
+              }
+            ],
+            "id": "bf1514"
+          },
+          {
+            "name": "BB Bent Over Row",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 135.0
+              },
+              {
+                "reps": 12,
+                "weight": 135.0
+              },
+              {
+                "reps": 12,
+                "weight": 135.0
+              }
+            ],
+            "id": "bf1515"
+          },
+          {
+            "name": "Hammer Curls",
+            "sets": [
+              {
+                "reps": 12,
+                "weight": 45.0
+              },
+              {
+                "reps": 12,
+                "weight": 45.0
+              },
+              {
+                "reps": 12,
+                "weight": 45.0
+              }
+            ],
+            "id": "bf1516"
+          },
+          {
+            "name": "Band Pull Aparts",
+            "sets": [
+              {
+                "reps": 15,
+                "weight": 0
+              },
+              {
+                "reps": 15,
+                "weight": 0
+              },
+              {
+                "reps": 15,
+                "weight": 0
+              }
+            ],
+            "id": "bf1517"
+          }
+        ]
+      },
+      {
+        "id": "bs1524",
+        "type": "Core",
+        "exercises": [
+          {
+            "name": "Weighted sit ups",
+            "sets": [
+              {
+                "reps": 20,
+                "weight": 15.0
+              },
+              {
+                "reps": 20,
+                "weight": 15.0
+              },
+              {
+                "reps": 20,
+                "weight": 15.0
+              }
+            ],
+            "id": "bf1520"
+          },
+          {
+            "name": "Weighted russian twists",
+            "sets": [
+              {
+                "reps": 20,
+                "weight": 20.0
+              },
+              {
+                "reps": 20,
+                "weight": 20.0
+              },
+              {
+                "reps": 20,
+                "weight": 20.0
+              }
+            ],
+            "id": "bf1521"
+          },
+          {
+            "name": "Leg raises",
+            "sets": [
+              {
+                "reps": 20,
+                "weight": 0
+              },
+              {
+                "reps": 20,
+                "weight": 0
+              },
+              {
+                "reps": 20,
+                "weight": 0
+              }
+            ],
+            "id": "bf1522"
+          },
+          {
+            "name": "Planks",
+            "sets": [
+              {
+                "reps": 60,
+                "weight": 0
+              },
+              {
+                "reps": 60,
+                "weight": 0
+              },
+              {
+                "reps": 60,
+                "weight": 0
+              }
+            ],
+            "id": "bf1523"
+          }
+        ]
       }
     ]
   }
