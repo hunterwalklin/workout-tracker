@@ -834,10 +834,10 @@
 "","","","band pull aparts","3(15)"
 
 === TAB: 12-28 ===
-"Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight","Core","Sets(reps)","weight"
-"incline db press","3(10,10,12)","50 lbs","Assisted pullups","3(12,12,8)","Band","Weighted sit ups","3(20)","15 lbs"
-"DB flys","3(12)","35 lbs","seated incline db curls","3(8,10,9)","40 lbs","Weighted russian twists","3(20)","20 lbs"
-"db shoulder press","3(12,12,8)","40 lbs","Single Arm DB curl","3(12,10,12)","25 lbs","Leg raises","3(20)","none"
-"db lateral raises","3(12)","22.5 lbs","Bent over BB row","3(12)","45 lbs","planks","3(60 sec)","none"
-"overhead db tricep extensions","3(12)","35 lbs","Hammer curls","3(12)","45 lbs"
+"Push dominant","Sets(reps)","weight","Pull dominant","Sets(reps)","weight","Core","Sets(reps)","weight","Leg Day","Sets(reps)","weight"
+"incline db press","3(10,10,12)","50 lbs","Assisted pullups","3(12,12,8)","Band","Weighted sit ups","3(20)","15 lbs","BB Squat","3(10)","65 lbs"
+"DB flys","3(12)","35 lbs","seated incline db curls","3(8,10,9)","40 lbs","Weighted russian twists","3(20)","20 lbs","Deadlift","3(10)","80 lbs"
+"db shoulder press","3(12,12,8)","40 lbs","Single Arm DB curl","3(12,10,12)","25 lbs","Leg raises","3(20)","none","reverse lunges","3(10 each leg)","30 lbs"
+"db lateral raises","3(12)","22.5 lbs","Bent over BB row","3(12)","45 lbs","planks","3(60 sec)","none","db goblet squat","3(12)","50 lbs"
+"overhead db tricep extensions","3(12)","35 lbs","Hammer curls","3(12)","45 lbs","","","","Calf raises ","5(25)","0 lbs"
 "","","","band pull aparts","3(15)"
